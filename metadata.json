@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Sky",
+  "description": "International airline ticket booking platform for Pakistan-based travelers across Turkish Airlines, Airblue, Qatar Airways, Emirates, Etihad Airways, and PIA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
